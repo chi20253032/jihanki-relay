@@ -1,0 +1,5 @@
+/ocr/worker.js
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'
+/ocr/*
+  Cache-Control: public, max-age=2592000
+  X-Content-Type-Options: nosniff
